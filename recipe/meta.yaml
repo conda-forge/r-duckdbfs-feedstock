@@ -3,7 +3,7 @@
 
 package:
   name: r-duckdbfs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b960804923f799eb6994e20c51581275775e1a30d7c266676eb0c95e4649d220
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
